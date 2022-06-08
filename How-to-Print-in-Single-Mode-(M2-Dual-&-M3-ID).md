@@ -1,6 +1,6 @@
 # Make sure the "Empty" profile has been imported!
 
-[Please review this guide]() if you're unable able to locate the Empty filament profile from your filament menu.
+[Please review this guide](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki) if you're unable able to locate the Empty filament profile from your filament menu.
 
 ***
 
