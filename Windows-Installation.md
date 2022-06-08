@@ -42,4 +42,4 @@
 
 # Now the MakerGear profiles are fully loaded into PrusaSlicer!
 
-* [Click here to return to the previous page](https://github.com/Garr-R/PrusaSlicer-MakerGear-Profile/wiki)
+* [Click here to return to the previous page](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki)
