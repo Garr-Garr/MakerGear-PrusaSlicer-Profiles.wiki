@@ -1,6 +1,6 @@
 _(Mac photos coming soon)_
 
-# Download the MakerGear PrusaSlicer profiles by clicking the link below:
+# Download the MakerGear PrusaSlicer by clicking the link below:
 
 > https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/archive/refs/heads/main.zip
 
