@@ -16,9 +16,9 @@ Click the link below to download a zip file of the latest MakerGear PrusaSlicer 
 
 Now we can manually import the newly downloaded profiles into PrusaSlicer:
 
-* [Windows Installation](https://github.com/Garr-R/PrusaSlicer-MakerGear-Profile/wiki/Windows-Installation)
-* [Mac Installation](https://github.com/Garr-R/PrusaSlicer-MakerGear-Profile/wiki/Mac-Installation)
-* [Linux Installation](https://github.com/Garr-R/PrusaSlicer-MakerGear-Profile/wiki/Linux-Installation)
+* [Windows Installation](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/Windows-Installation)
+* [Mac Installation](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/Mac-Installation)
+* [Linux Installation](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/Linux-Installation)
 
 _Please follow the steps below once you've downloaded and installed both PrusaSlicer and the MakerGear profiles._
 
@@ -41,9 +41,8 @@ _Please follow the steps below once you've downloaded and installed both PrusaSl
 ![Prusa_4](https://user-images.githubusercontent.com/52166834/172708099-9321fee1-39a8-4526-91c4-c06bfc19b4e5.png)
 
 ***
-# !INDEPENDENT DUAL USERS! 
 
-***
+# INDEPENDENT DUAL USERS!!!
 
 ### Please make sure you've selected the MakerGear - "Empty" filament type, as this is going to be very important for running single mode prints
 
