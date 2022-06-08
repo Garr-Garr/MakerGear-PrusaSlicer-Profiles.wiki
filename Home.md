@@ -12,7 +12,7 @@ Just in case you don't already have PrusaSlicer (version 2.4+) installed, here i
 
 Click the link below to download a zip file of the latest MakerGear PrusaSlicer Profiles.
 
-> https://github.com/Garr-R/PrusaSlicer-MakerGear-Profile/archive/refs/heads/main.zip
+> https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/archive/refs/heads/main.zip
 
 Now we can manually import the newly downloaded profiles into PrusaSlicer:
 
