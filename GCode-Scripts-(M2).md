@@ -1,7 +1,7 @@
 # Table of Contents
 
-* [Starting Script]()
-* [Ending Script]()
+* [Starting Script](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M2)#starting-script)
+* [Ending Script](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M2)#ending-script)
 
 # Starting Script:
 
