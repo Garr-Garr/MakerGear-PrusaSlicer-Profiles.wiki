@@ -1,7 +1,7 @@
 # Table of Contents
 
-* [Starting Script]()
-* [Ending Script]()
+* [Starting Script](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-ID-Duplication-Mode)#starting-script)
+* [Ending Script](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-ID-Duplication-Mode)#ending-script)
 
 # Starting Script
 
