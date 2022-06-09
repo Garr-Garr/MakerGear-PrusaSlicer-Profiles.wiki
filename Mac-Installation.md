@@ -12,12 +12,16 @@ _(Mac photos coming soon)_
 
 ![image](https://user-images.githubusercontent.com/52166834/172736164-1cef27bb-ddb3-4669-b132-69bde704ed32.png)
 
-### Go to the following location on your Mac computer:
+### Open PrusaSlicer and navigate to the following "Show configuration folder" menu 
 
-|  “HDD” -> ⁨Users⁩ -> ⁨username⁩ -> ⁨Library⁩ -> ⁨Application Support⁩ -> ⁨PrusaSlicer -> vendor
+![image](https://user-images.githubusercontent.com/52166834/172736782-7c7da4d1-bbf7-4fd2-ae6a-82219ebfb1b2.png)
 
-### Paste the contents (that we just copied) into the vendor folder
+> (Alternatively: “HDD” -> ⁨Users⁩ -> ⁨username⁩ -> ⁨Library⁩ -> ⁨Application Support⁩ -> ⁨PrusaSlicer -> vendor)
+
+### Paste the contents (that we just copied) into the "vendor" folder
 
 # Now the MakerGear profiles are fully loaded into PrusaSlicer!
+
+### Please shutdown and restart PrusaSlicer before continuing
 
 * [Click here to return to the previous page and continue the setup](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki)
