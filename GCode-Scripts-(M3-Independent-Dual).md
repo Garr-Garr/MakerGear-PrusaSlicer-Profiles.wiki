@@ -6,7 +6,7 @@
 * [Starting Script Part 2.1: Purging script (Single mode - Right Extruder)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-Independent-Dual)#part-21-purge-script-single-mode---right)
 * [Starting Script Part 2.2: Purging script (Dual mode)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-Independent-Dual)#part-22-purge-script-dual-mode)
 * [Ending Script](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-Independent-Dual)#ending-script)
-* [Tool Change Script]()
+* [Tool Change Script](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-Independent-Dual)#tool-change-script)
 
 # Starting Script
 
