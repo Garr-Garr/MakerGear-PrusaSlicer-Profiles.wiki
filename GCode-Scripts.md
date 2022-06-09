@@ -7,7 +7,7 @@
 # GCode Scripts:
 
 * Micro GCode Scripts - WIP
-* M2 GCode Scripts - WIP]()
+* [M2 GCode Scripts](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M2))
 * M2 Dual GCode Scripts - WIP
 * M3-SE GCode Scripts - WIP
 * [M3-ID GCode Scripts](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-Independent-Dual))
