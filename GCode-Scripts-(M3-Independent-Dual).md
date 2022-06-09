@@ -2,10 +2,10 @@
 
 * [Starting Script Part 1: Pre-heat and home](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/M3-ID-GCode-Scripts#part-1-pre-heat-and-home)
 
-* [Starting Script Part 2: Purging script (Single mode - Left Extruder)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/M3-ID-GCode-Scripts#part-2-purging-script-single-mode---left)
-* [Starting Script Part 2.1: Purging script (Single mode - Right Extruder)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/M3-ID-GCode-Scripts#part-21-purge-script-single-mode---right)
-* [Starting Script Part 2.2: Purging script (Dual mode)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/M3-ID-GCode-Scripts#part-22-purge-script-dual-mode)
-* [Ending Script](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/M3-ID-GCode-Scripts#ending-script)
+* [Starting Script Part 2: Purging script (Single mode - Left Extruder)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-Independent-Dual)#part-2-purging-script-single-mode---left)
+* [Starting Script Part 2.1: Purging script (Single mode - Right Extruder)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-Independent-Dual)#part-21-purge-script-single-mode---right)
+* [Starting Script Part 2.2: Purging script (Dual mode)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-Independent-Dual)#part-22-purge-script-dual-mode)
+* [Ending Script](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts-(M3-Independent-Dual)#ending-script)
 * [Tool Change Script]()
 
 # Starting Script
@@ -213,3 +213,21 @@
 > G1 Y230 F10000 ; move build plate out
 
 > M84 ; disable motors
+
+# Tool Change Script
+
+> {if next_extruder == 0}
+
+> T1 ; makes sure T1 is active
+
+> G1 X252 F4800 ; move T1 home
+
+> {endif}
+
+> {if next_extruder == 1}
+
+> T0 ; makes sure T0 is active
+
+> G1 X0 F4800 ; move T0 home
+
+> {endif}
