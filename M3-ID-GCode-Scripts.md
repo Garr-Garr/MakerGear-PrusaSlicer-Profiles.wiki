@@ -1,11 +1,11 @@
 # Table of Contents:
 
-* [Starting Script Part 1: Pre-heat and home](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/_new#part-1-pre-heat-and-home)
+* [Starting Script Part 1: Pre-heat and home](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/M3-ID-GCode-Scripts#part-1-pre-heat-and-home)
 
-* [Starting Script Part 2: Purging script (Single mode - Left Extruder)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/_new#part-2-purging-script-single-mode---left)
-* [Starting Script Part 2.1: Purging script (Single mode - Right Extruder)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/_new#part-21-purge-script-single-mode---right)
-* [Starting Script Part 2.2: Purging script (Dual mode)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/_new#part-22-purge-script-dual-mode)
-* [Ending Script](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/_new#ending-script)
+* [Starting Script Part 2: Purging script (Single mode - Left Extruder)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/M3-ID-GCode-Scripts#part-2-purging-script-single-mode---left)
+* [Starting Script Part 2.1: Purging script (Single mode - Right Extruder)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/M3-ID-GCode-Scripts#part-21-purge-script-single-mode---right)
+* [Starting Script Part 2.2: Purging script (Dual mode)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/M3-ID-GCode-Scripts#part-22-purge-script-dual-mode)
+* [Ending Script](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/M3-ID-GCode-Scripts#ending-script)
 
 # Starting Script
 
