@@ -11,7 +11,8 @@ Below you'll find a list of the different layer height presets for each nozzle s
 
 # 0.35mm Nozzle Layer Heights:
 
-* 0.10mm - Quality
+* 0.10mm - Fine
+* 0.15mm - Quality
 * 0.20mm - Normal
 * 0.25mm - Speed
 
