@@ -1,6 +1,6 @@
 # Downloading PrusaSlicer:
 
-Just in case you don't already have PrusaSlicer (version 2.4+) installed, here is a link to the official download page.
+Just in case you don't already have PrusaSlicer (version 2.5+) installed, here is a link to the official download page.
 
 **Please note, you'll need to open PrusaSlicer at least once before we can import the MakerGear profiles.**
 
@@ -42,7 +42,7 @@ _Please follow the steps below once you've downloaded and installed both PrusaSl
 
 ***
 
-# INDEPENDENT DUAL USERS!!!
+# ULTRA ONE AND INDEPENDENT DUAL USERS!!!
 
 ### Please make sure you've selected the MakerGear - "Empty" filament type, as this is going to be very important for running single mode prints
 
