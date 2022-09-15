@@ -4,7 +4,7 @@
 
 # Printing in Duplication Mode:
 
-### 1. Verify the M3-ID Duplication Mode profile is imported and selected
+### 1. Verify the M3-ID or U1 Duplication Mode profile is imported and selected
 
 ![duplication_mode_1](https://user-images.githubusercontent.com/52166834/172898607-fc7dfedd-621c-4927-90da-53b0f1b0c730.png)
  
