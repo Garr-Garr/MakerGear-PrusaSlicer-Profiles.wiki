@@ -9,9 +9,9 @@
 
 ### Slicing 3D-Models
 
-* [How to Print in Single Mode (M2 Dual & M3-ID)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Single-Mode-(M2-Dual-&-M3-ID))
-* [How to Print in Dual Mode (M2 Dual & M3-ID)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Dual-Mode-(M2-Dual-&-M3-ID))
-* [How to Print in Duplication Mode (M3-ID)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Duplication-Mode-(M3-ID))
+* [How to Print in Single Mode (M2 Dual, M3-ID, U1)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Single-Mode-(M2-Dual-&-M3-ID))
+* [How to Print in Dual Mode (M2 Dual, M3-ID, U1)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Dual-Mode-(M2-Dual-&-M3-ID))
+* [How to Print in Duplication Mode (M3-ID & U1)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Duplication-Mode-(M3-ID))
 
 ### Profile Documentation
 
@@ -23,5 +23,5 @@
 
 * [Software Endstops, Begone!](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/Software-Endstops,-Begone!)
 * [GCode Scripts](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/GCode-Scripts)
-* [Connecting to OctoPrint (M3)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/OctoPrint-Connection-(M3))
+* [Connecting to OctoPrint (M3 & U1)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/OctoPrint-Connection-(M3))
 
