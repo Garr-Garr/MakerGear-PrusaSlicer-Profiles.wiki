@@ -9,9 +9,9 @@
 
 ### Slicing 3D-Models
 
-* [How to Print in Single Mode (M2 Dual, M3-ID, U1)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Single-Mode-(M2-Dual-&-M3-ID))
-* [How to Print in Dual Mode (M2 Dual, M3-ID, U1)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Dual-Mode-(M2-Dual-&-M3-ID))
-* [How to Print in Duplication Mode (M3-ID & U1)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Duplication-Mode-(M3-ID))
+* [How to Print in Single Mode (M2 Dual, M3-ID, U1)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Single-Mode-(M2-Dual,-M3-ID,-U1))
+* [How to Print in Dual Mode (M2 Dual, M3-ID, U1)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Dual-Mode-(M2-Dual,-M3-ID,-U1))
+* [How to Print in Duplication Mode (M3-ID & U1)](https://github.com/Garr-R/MakerGear-PrusaSlicer-Profiles/wiki/How-to-Print-in-Duplication-Mode-(M3-ID-&-U1))
 
 ### Profile Documentation
 
